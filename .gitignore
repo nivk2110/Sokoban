@@ -1,0 +1,27 @@
+# --- Build Artifacts ---
+# Ignore the entire build folder where the final exe and obj are moved
+build/
+
+# --- Temporary TASM/TLINK Files ---
+# These are often created in the src folder before being moved or deleted
+*.obj
+*.exe
+*.map
+*.lst
+*.TR
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- DOSBox Specific ---
+# Ignore any logs or temp configuration files DOSBox might create
+dosbox*.conf
+stdout.txt
+stderr.txt
+
+# --- Exceptions ---
+# Ensure the tasm directory and its contents are ALWAYS included
+!tasm/
+!tasm/*.exe
+!tasm/*.EXE
